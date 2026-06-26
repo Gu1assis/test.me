@@ -1,2 +1,2 @@
 # test.me
-A minimal testing engine  
+A minimal testing engine for front end web projects
