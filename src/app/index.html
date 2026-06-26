@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Test Form</h1>
+        <form id="testForm">
+            <div class="form-group">
+                <label for="textInput">Enter Text:</label>
+                <input type="text" id="textInput" name="textInput" placeholder="Enter some text" required>
+            </div>
+
+            <div class="form-group">
+                <label for="imageInput">Upload Image:</label>
+                <input type="file" id="imageInput" name="imageInput" accept="image/*" required>
+                <div id="imagePreviewContainer" class="preview-container" style="display: none;">
+                    <p>Preview da imagem:</p>
+                    <img id="imagePreview" src="" alt="Preview da imagem">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <button type="submit">Submit</button>
+                <button type="reset">Clear</button>
+            </div>
+        </form>
+
+        <div id="result" class="result-container" style="display: none;">
+            <h2>Form Data</h2>
+            <p><strong>Text:</strong> <span id="resultText"></span></p>
+            <p><strong>Image:</strong> <span id="resultImage"></span></p>
+            <img id="previewImage" src="" alt="Preview" style="max-width: 300px; margin-top: 10px;">
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

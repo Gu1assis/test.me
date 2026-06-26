@@ -1,0 +1,16 @@
+{
+  "name": "test.me",
+  "version": "1.0.0",
+  "description": "minimal testing engine for frontend",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite src/app",
+    "build": "vite build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Gu1Assis",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^8.1.0"
+  }
+}
